@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+</head>
+<body>
+
+
+    <header>
+        <nav>
+            <a href="#">Workshops</a> |
+            <a href="#">FAQs</a> |
+            <a href="#">Register Now</a>
+        </nav>
+    </header>
+    <hr>
+
+    <main>
+        <div>
+            <h3>Your Details</h3>
+            <label for="name">Full Name</label> <br>
+            <input type="text" id="name" name="fullname" value="Jane Doe"> <br><br>
+
+            <label>Email</label> <br>
+            <input type="email" value="jane.doe@gmail.com">
+            <br><br>
+
+            <label for="phone">Phone</label><br>
+            <input type="number" value="01611898323">
+        </div>
+
+        <div>
+            <h3>Track Selection</h3>
+
+            <input type="radio" id="data" name="track" value="Data Science & AI" checked>
+            <label for="data">Data Science & AI</label><br>
+
+             <input type="radio" id="web" name="track" value="Web Development">
+            <label for="web">Web Development</label><br>
+
+             <input type="radio" id="cloud" name="track" value="Cloud Architecture">
+            <label for="cloud">Cloud Architecture</label>
+        </div>
+
+        <div>
+            <h3>T-Shirt Size</h3>
+            <select id="size" name="size">
+                <option value="" disabled>Select Size...</option>
+                <option value="">S</option>
+                <option value="m" selected>M</option>
+                <option value="l">L</option>
+                <option value="xl">XL</option>
+                <option value="xxl">XXL</option>
+            </select>
+        </div>
+
+        <div>
+            <h3>Preferences</h3>
+
+            <p>Dietary Requirements (check all that apply)</p>
+
+            <input type="checkbox" id="veg" name="diet" value="vegetarian" checked>
+            <label for="veg">Vegetarian</label>
+
+            <input type="checkbox" id="vegan" name="diet" value="vegan" checked>
+            <label for="veg">Vegan</label>
+
+            <input type="checkbox" id="gluten" name="diet" value="glutenfree">
+            <label for="veg">Gluten-Free</label>
+
+            <input type="checkbox" id="dairy" name="diet" value="dairyfree">
+            <label for="veg">Dairy-Free</label>
+
+            <input type="checkbox" id="none" name="diet" value="none">
+            <label for="veg">No Restrictions</label>
+
+        </div>
+
+        <div>
+            <p><strong>Standard Registration <del>$300</del>$225(Special Offer)</strong></p>
+            <button type="submit">REGISTER NOW</button>
+        </div>
+    </main>
+
+    
+
+</body>
+</html>
